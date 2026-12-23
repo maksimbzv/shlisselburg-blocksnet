@@ -1,0 +1,3 @@
+﻿service_type;service;objects;population;demand_per_1000;minutes;extended_minutes;capacity;demand;demand_within;demand_without;demand_left;deficit;capacity_within;capacity_without;capacity_left;Pstrong;Pweak
+school;Школы;2;13850;120;15;30;1617;1691;1160;454;77;531;1160;454;3;0,6859846244825547;0,9544648137196925
+kindergarten;Детские сады;4;13850;61;7;14;735;873;237;343;293;636;237;343;155;0,27147766323024053;0,6643757159221076

@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","name":"mall","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"way/448035515","@id":"way/448035515","name":"ТЦ Акватория","shop":"mall","service_id":57,"service_name":"mall","capacity":null},"geometry":{"type":"Point","coordinates":[31.03253790127236,59.94595531288565]}}]}

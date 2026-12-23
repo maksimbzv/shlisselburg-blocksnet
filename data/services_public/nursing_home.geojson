@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","name":"nursing_home","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"node/1225258531","service_id":44.0,"service_name":"Дом престарелых","capacity":null},"geometry":{"type":"Point","coordinates":[31.03466981132876,59.94653845442608]}}]}

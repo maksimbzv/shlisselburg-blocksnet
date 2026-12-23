@@ -1,0 +1,7 @@
+# Контрольные суммы графа и входных файлов должны совпадать на Windows и Linux.
+*.graphml -text
+*.geojson -text
+*.png binary
+*.ipynb text eol=lf
+*.md text eol=lf
+*.py text eol=lf

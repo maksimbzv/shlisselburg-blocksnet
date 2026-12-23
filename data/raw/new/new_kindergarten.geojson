@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "new_kindergarten",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32636" } },
+"features": [
+{ "type": "Feature", "properties": { "gid": 1, "service_id": 21.0, "capacity": 242, "service_name": "Детский сад", "status": "Учебный расчёт", "cap_low": 176, "cap_high": 307, "block_id": "B108" }, "geometry": { "type": "Point", "coordinates": [ 390415.276015023351647, 6644821.732330502942204 ] } }
+]
+}

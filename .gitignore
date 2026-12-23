@@ -42,3 +42,45 @@ ENV/
 
 # PyCharm env
 .idea
+.vscode/
+.env.*
+*.tmp
+*.check.geojson
+*.rar
+*.7z
+*.zip
+*.qmd
+*.qgs~
+*.qgz~
+~$*
+Thumbs.db
+.DS_Store
+
+# Локальные оригиналы сервисов, архивы и служебные файлы QGIS
+/data/raw/*
+!/data/raw/*.geojson
+!/data/raw/new/
+/data/raw/new/*
+!/data/raw/new/*.geojson
+
+# Снимок пешеходной сети S0 и его контрольная сумма
+/data/processed/*
+!/data/processed/provision/
+/data/processed/provision/*
+!/data/processed/provision/02_walk_graph.graphml
+!/data/processed/provision/graph_snapshot.json
+
+# Итоги и иллюстрации для README
+/output/*
+!/output/shlisselburg_*.geojson
+!/output/shlisselburg_*.csv
+/output/*.check.geojson
+!/output/maps/
+!/output/maps_project/
+/output/maps/*
+/output/maps_project/*
+!/output/maps/provision_strong_school.png
+!/output/maps/provision_strong_kindergarten.png
+!/output/maps_project/provision_strong_school.png
+!/output/maps_project/provision_strong_kindergarten.png
+!/output/maps_project/project_layout.png
